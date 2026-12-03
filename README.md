@@ -1,15 +1,12 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
-
+## DATE:3.12.26
 ## AIM: 
 To create the solid model from given drawing and section the solid model
-
 ## REQUIREMENTS: 
 1. Autodesk fusion 360
 2. Windows 10
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
-
 ## PROCEDURE:
 1.	Open new file and then select sketch icon.
 2.	Select the plane for sketching. 
@@ -36,15 +33,13 @@ To create the solid model from given drawing and section the solid model
  8.Use revolve option to convert 2D to 3D.
  
  ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
-
 ## INPUT:
 
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
-
 ## OUTPUT:
-
-
+<img width="1066" height="762" alt="image" src="https://github.com/user-attachments/assets/62fe1ee5-3184-406c-a3a6-09dff2a7995e" />
 ## RESULT:
 Thus, the cut section for solid model is created.
+
 
 
